@@ -890,6 +890,96 @@
               "jpg": "media/events/images/29/88c3cc8360a8c4aa-1600.jpg"
             }
           ]
+        },
+        {
+          "id": "742a0b1e9a378d0f",
+          "source": "events/images/29/photo_2024-11-05_15-08-23.jpg",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 480,
+              "webp": "media/events/images/29/742a0b1e9a378d0f-480.webp",
+              "jpg": "media/events/images/29/742a0b1e9a378d0f-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 961,
+              "webp": "media/events/images/29/742a0b1e9a378d0f-960.webp",
+              "jpg": "media/events/images/29/742a0b1e9a378d0f-960.jpg"
+            },
+            {
+              "width": 1200,
+              "height": 1201,
+              "webp": "media/events/images/29/742a0b1e9a378d0f-1600.webp",
+              "jpg": "media/events/images/29/742a0b1e9a378d0f-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b45b749b235490f8",
+          "source": "events/images/29/photo_2026-11-01_20-46-26.jpg",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 653,
+              "webp": "media/events/images/29/b45b749b235490f8-480.webp",
+              "jpg": "media/events/images/29/b45b749b235490f8-480.jpg"
+            },
+            {
+              "width": 941,
+              "height": 1280,
+              "webp": "media/events/images/29/b45b749b235490f8-960.webp",
+              "jpg": "media/events/images/29/b45b749b235490f8-960.jpg"
+            }
+          ]
+        },
+        {
+          "id": "7d341e6230f16244",
+          "source": "events/images/29/photo_2026-11-01_20-46-27.jpg",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/29/7d341e6230f16244-480.webp",
+              "jpg": "media/events/images/29/7d341e6230f16244-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/29/7d341e6230f16244-960.webp",
+              "jpg": "media/events/images/29/7d341e6230f16244-960.jpg"
+            }
+          ]
+        },
+        {
+          "id": "3f40e24be782a06c",
+          "source": "events/images/29/photo_2026-11-01_20-46-34.jpg",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/29/3f40e24be782a06c-480.webp",
+              "jpg": "media/events/images/29/3f40e24be782a06c-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/29/3f40e24be782a06c-960.webp",
+              "jpg": "media/events/images/29/3f40e24be782a06c-960.jpg"
+            }
+          ]
         }
       ],
       "posters": [
@@ -5437,6 +5527,1362 @@
         }
       ]
     },
+    "47": {
+      "images": [
+        {
+          "id": "94f6e8e4b5992a57",
+          "source": "events/images/47/IMG_9656.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/94f6e8e4b5992a57-480.webp",
+              "jpg": "media/events/images/47/94f6e8e4b5992a57-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/94f6e8e4b5992a57-960.webp",
+              "jpg": "media/events/images/47/94f6e8e4b5992a57-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/94f6e8e4b5992a57-1600.webp",
+              "jpg": "media/events/images/47/94f6e8e4b5992a57-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "07071e8229c90a57",
+          "source": "events/images/47/IMG_9663.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/07071e8229c90a57-480.webp",
+              "jpg": "media/events/images/47/07071e8229c90a57-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/07071e8229c90a57-960.webp",
+              "jpg": "media/events/images/47/07071e8229c90a57-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/07071e8229c90a57-1600.webp",
+              "jpg": "media/events/images/47/07071e8229c90a57-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "e4b3cda974ef1e9a",
+          "source": "events/images/47/IMG_9664.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/e4b3cda974ef1e9a-480.webp",
+              "jpg": "media/events/images/47/e4b3cda974ef1e9a-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/e4b3cda974ef1e9a-960.webp",
+              "jpg": "media/events/images/47/e4b3cda974ef1e9a-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/e4b3cda974ef1e9a-1600.webp",
+              "jpg": "media/events/images/47/e4b3cda974ef1e9a-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "60db68026e3bda7e",
+          "source": "events/images/47/IMG_9690.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/60db68026e3bda7e-480.webp",
+              "jpg": "media/events/images/47/60db68026e3bda7e-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/60db68026e3bda7e-960.webp",
+              "jpg": "media/events/images/47/60db68026e3bda7e-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/60db68026e3bda7e-1600.webp",
+              "jpg": "media/events/images/47/60db68026e3bda7e-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "7aaf5f58b42dfa27",
+          "source": "events/images/47/IMG_9692.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/7aaf5f58b42dfa27-480.webp",
+              "jpg": "media/events/images/47/7aaf5f58b42dfa27-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/7aaf5f58b42dfa27-960.webp",
+              "jpg": "media/events/images/47/7aaf5f58b42dfa27-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/7aaf5f58b42dfa27-1600.webp",
+              "jpg": "media/events/images/47/7aaf5f58b42dfa27-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "6eb40c2d0d78da8f",
+          "source": "events/images/47/IMG_9693.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/6eb40c2d0d78da8f-480.webp",
+              "jpg": "media/events/images/47/6eb40c2d0d78da8f-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/6eb40c2d0d78da8f-960.webp",
+              "jpg": "media/events/images/47/6eb40c2d0d78da8f-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/6eb40c2d0d78da8f-1600.webp",
+              "jpg": "media/events/images/47/6eb40c2d0d78da8f-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "a6e1d70d80264f54",
+          "source": "events/images/47/IMG_9695.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/a6e1d70d80264f54-480.webp",
+              "jpg": "media/events/images/47/a6e1d70d80264f54-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/a6e1d70d80264f54-960.webp",
+              "jpg": "media/events/images/47/a6e1d70d80264f54-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/a6e1d70d80264f54-1600.webp",
+              "jpg": "media/events/images/47/a6e1d70d80264f54-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "00d6b45e3d41f193",
+          "source": "events/images/47/IMG_9696.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 360,
+              "webp": "media/events/images/47/00d6b45e3d41f193-480.webp",
+              "jpg": "media/events/images/47/00d6b45e3d41f193-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "webp": "media/events/images/47/00d6b45e3d41f193-960.webp",
+              "jpg": "media/events/images/47/00d6b45e3d41f193-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 1200,
+              "webp": "media/events/images/47/00d6b45e3d41f193-1600.webp",
+              "jpg": "media/events/images/47/00d6b45e3d41f193-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2b84f48ea5e91983",
+          "source": "events/images/47/IMG_9704.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/2b84f48ea5e91983-480.webp",
+              "jpg": "media/events/images/47/2b84f48ea5e91983-480.jpg"
+            },
+            {
+              "width": 720,
+              "height": 1280,
+              "webp": "media/events/images/47/2b84f48ea5e91983-960.webp",
+              "jpg": "media/events/images/47/2b84f48ea5e91983-960.jpg"
+            }
+          ]
+        },
+        {
+          "id": "afef134014ae7699",
+          "source": "events/images/47/IMG_9706.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/afef134014ae7699-480.webp",
+              "jpg": "media/events/images/47/afef134014ae7699-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/afef134014ae7699-960.webp",
+              "jpg": "media/events/images/47/afef134014ae7699-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/afef134014ae7699-1600.webp",
+              "jpg": "media/events/images/47/afef134014ae7699-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1ea97a1b9df6d331",
+          "source": "events/images/47/IMG_9707.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/1ea97a1b9df6d331-480.webp",
+              "jpg": "media/events/images/47/1ea97a1b9df6d331-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/1ea97a1b9df6d331-960.webp",
+              "jpg": "media/events/images/47/1ea97a1b9df6d331-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/1ea97a1b9df6d331-1600.webp",
+              "jpg": "media/events/images/47/1ea97a1b9df6d331-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "0417582f4cd927bc",
+          "source": "events/images/47/IMG_9724.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/0417582f4cd927bc-480.webp",
+              "jpg": "media/events/images/47/0417582f4cd927bc-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/0417582f4cd927bc-960.webp",
+              "jpg": "media/events/images/47/0417582f4cd927bc-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/0417582f4cd927bc-1600.webp",
+              "jpg": "media/events/images/47/0417582f4cd927bc-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "8259eb159ef859f2",
+          "source": "events/images/47/IMG_9725.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/8259eb159ef859f2-480.webp",
+              "jpg": "media/events/images/47/8259eb159ef859f2-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/8259eb159ef859f2-960.webp",
+              "jpg": "media/events/images/47/8259eb159ef859f2-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/8259eb159ef859f2-1600.webp",
+              "jpg": "media/events/images/47/8259eb159ef859f2-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "7e9673f8a710a565",
+          "source": "events/images/47/IMG_9726.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 360,
+              "webp": "media/events/images/47/7e9673f8a710a565-480.webp",
+              "jpg": "media/events/images/47/7e9673f8a710a565-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "webp": "media/events/images/47/7e9673f8a710a565-960.webp",
+              "jpg": "media/events/images/47/7e9673f8a710a565-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 1200,
+              "webp": "media/events/images/47/7e9673f8a710a565-1600.webp",
+              "jpg": "media/events/images/47/7e9673f8a710a565-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "22ce9b2d3aaa5524",
+          "source": "events/images/47/IMG_9727.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/22ce9b2d3aaa5524-480.webp",
+              "jpg": "media/events/images/47/22ce9b2d3aaa5524-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/22ce9b2d3aaa5524-960.webp",
+              "jpg": "media/events/images/47/22ce9b2d3aaa5524-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/22ce9b2d3aaa5524-1600.webp",
+              "jpg": "media/events/images/47/22ce9b2d3aaa5524-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1ac446aba3215132",
+          "source": "events/images/47/IMG_9735.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/1ac446aba3215132-480.webp",
+              "jpg": "media/events/images/47/1ac446aba3215132-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/1ac446aba3215132-960.webp",
+              "jpg": "media/events/images/47/1ac446aba3215132-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/1ac446aba3215132-1600.webp",
+              "jpg": "media/events/images/47/1ac446aba3215132-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "4a96829840dd7f27",
+          "source": "events/images/47/IMG_9741.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/4a96829840dd7f27-480.webp",
+              "jpg": "media/events/images/47/4a96829840dd7f27-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/4a96829840dd7f27-960.webp",
+              "jpg": "media/events/images/47/4a96829840dd7f27-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/4a96829840dd7f27-1600.webp",
+              "jpg": "media/events/images/47/4a96829840dd7f27-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "0df903088a1c83fa",
+          "source": "events/images/47/IMG_9742.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/0df903088a1c83fa-480.webp",
+              "jpg": "media/events/images/47/0df903088a1c83fa-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/0df903088a1c83fa-960.webp",
+              "jpg": "media/events/images/47/0df903088a1c83fa-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/0df903088a1c83fa-1600.webp",
+              "jpg": "media/events/images/47/0df903088a1c83fa-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "6b7c0144028df976",
+          "source": "events/images/47/IMG_9744.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/6b7c0144028df976-480.webp",
+              "jpg": "media/events/images/47/6b7c0144028df976-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/6b7c0144028df976-960.webp",
+              "jpg": "media/events/images/47/6b7c0144028df976-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/6b7c0144028df976-1600.webp",
+              "jpg": "media/events/images/47/6b7c0144028df976-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "c9d74d16926551cd",
+          "source": "events/images/47/IMG_9747.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/c9d74d16926551cd-480.webp",
+              "jpg": "media/events/images/47/c9d74d16926551cd-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/c9d74d16926551cd-960.webp",
+              "jpg": "media/events/images/47/c9d74d16926551cd-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/c9d74d16926551cd-1600.webp",
+              "jpg": "media/events/images/47/c9d74d16926551cd-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "24a7bd53a35be407",
+          "source": "events/images/47/IMG_9751.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/24a7bd53a35be407-480.webp",
+              "jpg": "media/events/images/47/24a7bd53a35be407-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/24a7bd53a35be407-960.webp",
+              "jpg": "media/events/images/47/24a7bd53a35be407-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/24a7bd53a35be407-1600.webp",
+              "jpg": "media/events/images/47/24a7bd53a35be407-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "fcd990641da15f6d",
+          "source": "events/images/47/IMG_9752.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/fcd990641da15f6d-480.webp",
+              "jpg": "media/events/images/47/fcd990641da15f6d-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/fcd990641da15f6d-960.webp",
+              "jpg": "media/events/images/47/fcd990641da15f6d-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/fcd990641da15f6d-1600.webp",
+              "jpg": "media/events/images/47/fcd990641da15f6d-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "4feddc5faa161309",
+          "source": "events/images/47/IMG_9753.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/4feddc5faa161309-480.webp",
+              "jpg": "media/events/images/47/4feddc5faa161309-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/4feddc5faa161309-960.webp",
+              "jpg": "media/events/images/47/4feddc5faa161309-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/4feddc5faa161309-1600.webp",
+              "jpg": "media/events/images/47/4feddc5faa161309-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "14d8de8366dc1765",
+          "source": "events/images/47/IMG_9754.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/14d8de8366dc1765-480.webp",
+              "jpg": "media/events/images/47/14d8de8366dc1765-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/14d8de8366dc1765-960.webp",
+              "jpg": "media/events/images/47/14d8de8366dc1765-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/14d8de8366dc1765-1600.webp",
+              "jpg": "media/events/images/47/14d8de8366dc1765-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "12f7d015c1ac3e1d",
+          "source": "events/images/47/IMG_9755.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/12f7d015c1ac3e1d-480.webp",
+              "jpg": "media/events/images/47/12f7d015c1ac3e1d-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/12f7d015c1ac3e1d-960.webp",
+              "jpg": "media/events/images/47/12f7d015c1ac3e1d-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/12f7d015c1ac3e1d-1600.webp",
+              "jpg": "media/events/images/47/12f7d015c1ac3e1d-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "84ba98d7a871fa65",
+          "source": "events/images/47/IMG_9756.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/84ba98d7a871fa65-480.webp",
+              "jpg": "media/events/images/47/84ba98d7a871fa65-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/84ba98d7a871fa65-960.webp",
+              "jpg": "media/events/images/47/84ba98d7a871fa65-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/84ba98d7a871fa65-1600.webp",
+              "jpg": "media/events/images/47/84ba98d7a871fa65-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "490ff13e4b1d6466",
+          "source": "events/images/47/IMG_9757.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/490ff13e4b1d6466-480.webp",
+              "jpg": "media/events/images/47/490ff13e4b1d6466-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/490ff13e4b1d6466-960.webp",
+              "jpg": "media/events/images/47/490ff13e4b1d6466-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/490ff13e4b1d6466-1600.webp",
+              "jpg": "media/events/images/47/490ff13e4b1d6466-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "7f67c63548621220",
+          "source": "events/images/47/IMG_9758.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/7f67c63548621220-480.webp",
+              "jpg": "media/events/images/47/7f67c63548621220-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/7f67c63548621220-960.webp",
+              "jpg": "media/events/images/47/7f67c63548621220-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/7f67c63548621220-1600.webp",
+              "jpg": "media/events/images/47/7f67c63548621220-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "47799b51cb2c4895",
+          "source": "events/images/47/IMG_9759.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/47799b51cb2c4895-480.webp",
+              "jpg": "media/events/images/47/47799b51cb2c4895-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/47799b51cb2c4895-960.webp",
+              "jpg": "media/events/images/47/47799b51cb2c4895-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/47799b51cb2c4895-1600.webp",
+              "jpg": "media/events/images/47/47799b51cb2c4895-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "0923b1ff3113f84a",
+          "source": "events/images/47/IMG_9760.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/0923b1ff3113f84a-480.webp",
+              "jpg": "media/events/images/47/0923b1ff3113f84a-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/0923b1ff3113f84a-960.webp",
+              "jpg": "media/events/images/47/0923b1ff3113f84a-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/0923b1ff3113f84a-1600.webp",
+              "jpg": "media/events/images/47/0923b1ff3113f84a-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "6827e1246513a6b7",
+          "source": "events/images/47/IMG_9762.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/6827e1246513a6b7-480.webp",
+              "jpg": "media/events/images/47/6827e1246513a6b7-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/6827e1246513a6b7-960.webp",
+              "jpg": "media/events/images/47/6827e1246513a6b7-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/6827e1246513a6b7-1600.webp",
+              "jpg": "media/events/images/47/6827e1246513a6b7-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "8764f1a10c6b8e24",
+          "source": "events/images/47/IMG_9763.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/8764f1a10c6b8e24-480.webp",
+              "jpg": "media/events/images/47/8764f1a10c6b8e24-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/8764f1a10c6b8e24-960.webp",
+              "jpg": "media/events/images/47/8764f1a10c6b8e24-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/8764f1a10c6b8e24-1600.webp",
+              "jpg": "media/events/images/47/8764f1a10c6b8e24-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "8154bd49747717bb",
+          "source": "events/images/47/IMG_9764.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/8154bd49747717bb-480.webp",
+              "jpg": "media/events/images/47/8154bd49747717bb-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/8154bd49747717bb-960.webp",
+              "jpg": "media/events/images/47/8154bd49747717bb-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/8154bd49747717bb-1600.webp",
+              "jpg": "media/events/images/47/8154bd49747717bb-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b0dccc080b1246d0",
+          "source": "events/images/47/IMG_9767.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/b0dccc080b1246d0-480.webp",
+              "jpg": "media/events/images/47/b0dccc080b1246d0-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/b0dccc080b1246d0-960.webp",
+              "jpg": "media/events/images/47/b0dccc080b1246d0-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/b0dccc080b1246d0-1600.webp",
+              "jpg": "media/events/images/47/b0dccc080b1246d0-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "90b59c538f1fc1c9",
+          "source": "events/images/47/IMG_9768.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/90b59c538f1fc1c9-480.webp",
+              "jpg": "media/events/images/47/90b59c538f1fc1c9-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/90b59c538f1fc1c9-960.webp",
+              "jpg": "media/events/images/47/90b59c538f1fc1c9-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/90b59c538f1fc1c9-1600.webp",
+              "jpg": "media/events/images/47/90b59c538f1fc1c9-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "51914e93bca1e463",
+          "source": "events/images/47/IMG_9769.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/51914e93bca1e463-480.webp",
+              "jpg": "media/events/images/47/51914e93bca1e463-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/51914e93bca1e463-960.webp",
+              "jpg": "media/events/images/47/51914e93bca1e463-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/51914e93bca1e463-1600.webp",
+              "jpg": "media/events/images/47/51914e93bca1e463-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b3c1ad374d2b3881",
+          "source": "events/images/47/IMG_9770.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/b3c1ad374d2b3881-480.webp",
+              "jpg": "media/events/images/47/b3c1ad374d2b3881-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/b3c1ad374d2b3881-960.webp",
+              "jpg": "media/events/images/47/b3c1ad374d2b3881-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/b3c1ad374d2b3881-1600.webp",
+              "jpg": "media/events/images/47/b3c1ad374d2b3881-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "6462a2e2020f9beb",
+          "source": "events/images/47/IMG_9772.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/6462a2e2020f9beb-480.webp",
+              "jpg": "media/events/images/47/6462a2e2020f9beb-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/6462a2e2020f9beb-960.webp",
+              "jpg": "media/events/images/47/6462a2e2020f9beb-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/6462a2e2020f9beb-1600.webp",
+              "jpg": "media/events/images/47/6462a2e2020f9beb-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "4f29af075a45d6e9",
+          "source": "events/images/47/IMG_9773.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/4f29af075a45d6e9-480.webp",
+              "jpg": "media/events/images/47/4f29af075a45d6e9-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/4f29af075a45d6e9-960.webp",
+              "jpg": "media/events/images/47/4f29af075a45d6e9-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/4f29af075a45d6e9-1600.webp",
+              "jpg": "media/events/images/47/4f29af075a45d6e9-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "745011b924c45c72",
+          "source": "events/images/47/IMG_9774.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/47/745011b924c45c72-480.webp",
+              "jpg": "media/events/images/47/745011b924c45c72-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/47/745011b924c45c72-960.webp",
+              "jpg": "media/events/images/47/745011b924c45c72-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/47/745011b924c45c72-1600.webp",
+              "jpg": "media/events/images/47/745011b924c45c72-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "6e62d1d1a5ed0a18",
+          "source": "events/images/47/IMG_9776.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 853,
+              "webp": "media/events/images/47/6e62d1d1a5ed0a18-480.webp",
+              "jpg": "media/events/images/47/6e62d1d1a5ed0a18-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1706,
+              "webp": "media/events/images/47/6e62d1d1a5ed0a18-960.webp",
+              "jpg": "media/events/images/47/6e62d1d1a5ed0a18-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2844,
+              "webp": "media/events/images/47/6e62d1d1a5ed0a18-1600.webp",
+              "jpg": "media/events/images/47/6e62d1d1a5ed0a18-1600.jpg"
+            }
+          ]
+        }
+      ],
+      "posters": [
+        {
+          "id": "51c8f8f46ce01aa1",
+          "source": "events/poster/47/poster-47.png",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 480,
+              "webp": "media/events/poster/47/51c8f8f46ce01aa1-480.webp",
+              "jpg": "media/events/poster/47/51c8f8f46ce01aa1-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 960,
+              "webp": "media/events/poster/47/51c8f8f46ce01aa1-960.webp",
+              "jpg": "media/events/poster/47/51c8f8f46ce01aa1-960.jpg"
+            },
+            {
+              "width": 1254,
+              "height": 1254,
+              "webp": "media/events/poster/47/51c8f8f46ce01aa1-1600.webp",
+              "jpg": "media/events/poster/47/51c8f8f46ce01aa1-1600.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "48": {
+      "images": [
+        {
+          "id": "3057e0410d28e6a7",
+          "source": "events/images/48/IMG_0272.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/48/3057e0410d28e6a7-480.webp",
+              "jpg": "media/events/images/48/3057e0410d28e6a7-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/48/3057e0410d28e6a7-960.webp",
+              "jpg": "media/events/images/48/3057e0410d28e6a7-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/48/3057e0410d28e6a7-1600.webp",
+              "jpg": "media/events/images/48/3057e0410d28e6a7-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1ea41be32dbb6746",
+          "source": "events/images/48/IMG_0273.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/48/1ea41be32dbb6746-480.webp",
+              "jpg": "media/events/images/48/1ea41be32dbb6746-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/48/1ea41be32dbb6746-960.webp",
+              "jpg": "media/events/images/48/1ea41be32dbb6746-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/48/1ea41be32dbb6746-1600.webp",
+              "jpg": "media/events/images/48/1ea41be32dbb6746-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "3050cfe5dc34dfc3",
+          "source": "events/images/48/IMG_0274.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/48/3050cfe5dc34dfc3-480.webp",
+              "jpg": "media/events/images/48/3050cfe5dc34dfc3-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/48/3050cfe5dc34dfc3-960.webp",
+              "jpg": "media/events/images/48/3050cfe5dc34dfc3-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/48/3050cfe5dc34dfc3-1600.webp",
+              "jpg": "media/events/images/48/3050cfe5dc34dfc3-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "51e625be850c9631",
+          "source": "events/images/48/IMG_0295.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 640,
+              "webp": "media/events/images/48/51e625be850c9631-480.webp",
+              "jpg": "media/events/images/48/51e625be850c9631-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1280,
+              "webp": "media/events/images/48/51e625be850c9631-960.webp",
+              "jpg": "media/events/images/48/51e625be850c9631-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 2133,
+              "webp": "media/events/images/48/51e625be850c9631-1600.webp",
+              "jpg": "media/events/images/48/51e625be850c9631-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "8f0b560c5e8fe3f1",
+          "source": "events/images/48/IMG_0300.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 360,
+              "webp": "media/events/images/48/8f0b560c5e8fe3f1-480.webp",
+              "jpg": "media/events/images/48/8f0b560c5e8fe3f1-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "webp": "media/events/images/48/8f0b560c5e8fe3f1-960.webp",
+              "jpg": "media/events/images/48/8f0b560c5e8fe3f1-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 1200,
+              "webp": "media/events/images/48/8f0b560c5e8fe3f1-1600.webp",
+              "jpg": "media/events/images/48/8f0b560c5e8fe3f1-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "5be8241ccce07010",
+          "source": "events/images/48/IMG_0301.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 360,
+              "webp": "media/events/images/48/5be8241ccce07010-480.webp",
+              "jpg": "media/events/images/48/5be8241ccce07010-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "webp": "media/events/images/48/5be8241ccce07010-960.webp",
+              "jpg": "media/events/images/48/5be8241ccce07010-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 1200,
+              "webp": "media/events/images/48/5be8241ccce07010-1600.webp",
+              "jpg": "media/events/images/48/5be8241ccce07010-1600.jpg"
+            }
+          ]
+        },
+        {
+          "id": "405c4077dbfb33cb",
+          "source": "events/images/48/IMG_0303.JPG",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 360,
+              "webp": "media/events/images/48/405c4077dbfb33cb-480.webp",
+              "jpg": "media/events/images/48/405c4077dbfb33cb-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 720,
+              "webp": "media/events/images/48/405c4077dbfb33cb-960.webp",
+              "jpg": "media/events/images/48/405c4077dbfb33cb-960.jpg"
+            },
+            {
+              "width": 1600,
+              "height": 1200,
+              "webp": "media/events/images/48/405c4077dbfb33cb-1600.webp",
+              "jpg": "media/events/images/48/405c4077dbfb33cb-1600.jpg"
+            }
+          ]
+        }
+      ],
+      "posters": [
+        {
+          "id": "b51c7b4e8ff4ccfb",
+          "source": "events/poster/48/poster-48.png",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 506,
+              "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-480.webp",
+              "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 1013,
+              "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-960.webp",
+              "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-960.jpg"
+            },
+            {
+              "width": 1124,
+              "height": 1186,
+              "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-1600.webp",
+              "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-1600.jpg"
+            }
+          ]
+        }
+      ]
+    },
     "sfd-1403": {
       "images": [
         {
@@ -6786,6 +8232,96 @@
           "height": 2842,
           "webp": "media/events/images/29/88c3cc8360a8c4aa-1600.webp",
           "jpg": "media/events/images/29/88c3cc8360a8c4aa-1600.jpg"
+        }
+      ]
+    },
+    "events/images/29/photo_2024-11-05_15-08-23.jpg": {
+      "id": "742a0b1e9a378d0f",
+      "source": "events/images/29/photo_2024-11-05_15-08-23.jpg",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 480,
+          "webp": "media/events/images/29/742a0b1e9a378d0f-480.webp",
+          "jpg": "media/events/images/29/742a0b1e9a378d0f-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 961,
+          "webp": "media/events/images/29/742a0b1e9a378d0f-960.webp",
+          "jpg": "media/events/images/29/742a0b1e9a378d0f-960.jpg"
+        },
+        {
+          "width": 1200,
+          "height": 1201,
+          "webp": "media/events/images/29/742a0b1e9a378d0f-1600.webp",
+          "jpg": "media/events/images/29/742a0b1e9a378d0f-1600.jpg"
+        }
+      ]
+    },
+    "events/images/29/photo_2026-11-01_20-46-26.jpg": {
+      "id": "b45b749b235490f8",
+      "source": "events/images/29/photo_2026-11-01_20-46-26.jpg",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 653,
+          "webp": "media/events/images/29/b45b749b235490f8-480.webp",
+          "jpg": "media/events/images/29/b45b749b235490f8-480.jpg"
+        },
+        {
+          "width": 941,
+          "height": 1280,
+          "webp": "media/events/images/29/b45b749b235490f8-960.webp",
+          "jpg": "media/events/images/29/b45b749b235490f8-960.jpg"
+        }
+      ]
+    },
+    "events/images/29/photo_2026-11-01_20-46-27.jpg": {
+      "id": "7d341e6230f16244",
+      "source": "events/images/29/photo_2026-11-01_20-46-27.jpg",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/29/7d341e6230f16244-480.webp",
+          "jpg": "media/events/images/29/7d341e6230f16244-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/29/7d341e6230f16244-960.webp",
+          "jpg": "media/events/images/29/7d341e6230f16244-960.jpg"
+        }
+      ]
+    },
+    "events/images/29/photo_2026-11-01_20-46-34.jpg": {
+      "id": "3f40e24be782a06c",
+      "source": "events/images/29/photo_2026-11-01_20-46-34.jpg",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/29/3f40e24be782a06c-480.webp",
+          "jpg": "media/events/images/29/3f40e24be782a06c-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/29/3f40e24be782a06c-960.webp",
+          "jpg": "media/events/images/29/3f40e24be782a06c-960.jpg"
         }
       ]
     },
@@ -10941,6 +12477,1296 @@
         }
       ]
     },
+    "events/images/47/IMG_9656.JPG": {
+      "id": "94f6e8e4b5992a57",
+      "source": "events/images/47/IMG_9656.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/94f6e8e4b5992a57-480.webp",
+          "jpg": "media/events/images/47/94f6e8e4b5992a57-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/94f6e8e4b5992a57-960.webp",
+          "jpg": "media/events/images/47/94f6e8e4b5992a57-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/94f6e8e4b5992a57-1600.webp",
+          "jpg": "media/events/images/47/94f6e8e4b5992a57-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9663.JPG": {
+      "id": "07071e8229c90a57",
+      "source": "events/images/47/IMG_9663.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/07071e8229c90a57-480.webp",
+          "jpg": "media/events/images/47/07071e8229c90a57-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/07071e8229c90a57-960.webp",
+          "jpg": "media/events/images/47/07071e8229c90a57-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/07071e8229c90a57-1600.webp",
+          "jpg": "media/events/images/47/07071e8229c90a57-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9664.JPG": {
+      "id": "e4b3cda974ef1e9a",
+      "source": "events/images/47/IMG_9664.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/e4b3cda974ef1e9a-480.webp",
+          "jpg": "media/events/images/47/e4b3cda974ef1e9a-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/e4b3cda974ef1e9a-960.webp",
+          "jpg": "media/events/images/47/e4b3cda974ef1e9a-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/e4b3cda974ef1e9a-1600.webp",
+          "jpg": "media/events/images/47/e4b3cda974ef1e9a-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9690.JPG": {
+      "id": "60db68026e3bda7e",
+      "source": "events/images/47/IMG_9690.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/60db68026e3bda7e-480.webp",
+          "jpg": "media/events/images/47/60db68026e3bda7e-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/60db68026e3bda7e-960.webp",
+          "jpg": "media/events/images/47/60db68026e3bda7e-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/60db68026e3bda7e-1600.webp",
+          "jpg": "media/events/images/47/60db68026e3bda7e-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9692.JPG": {
+      "id": "7aaf5f58b42dfa27",
+      "source": "events/images/47/IMG_9692.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/7aaf5f58b42dfa27-480.webp",
+          "jpg": "media/events/images/47/7aaf5f58b42dfa27-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/7aaf5f58b42dfa27-960.webp",
+          "jpg": "media/events/images/47/7aaf5f58b42dfa27-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/7aaf5f58b42dfa27-1600.webp",
+          "jpg": "media/events/images/47/7aaf5f58b42dfa27-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9693.JPG": {
+      "id": "6eb40c2d0d78da8f",
+      "source": "events/images/47/IMG_9693.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/6eb40c2d0d78da8f-480.webp",
+          "jpg": "media/events/images/47/6eb40c2d0d78da8f-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/6eb40c2d0d78da8f-960.webp",
+          "jpg": "media/events/images/47/6eb40c2d0d78da8f-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/6eb40c2d0d78da8f-1600.webp",
+          "jpg": "media/events/images/47/6eb40c2d0d78da8f-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9695.JPG": {
+      "id": "a6e1d70d80264f54",
+      "source": "events/images/47/IMG_9695.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/a6e1d70d80264f54-480.webp",
+          "jpg": "media/events/images/47/a6e1d70d80264f54-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/a6e1d70d80264f54-960.webp",
+          "jpg": "media/events/images/47/a6e1d70d80264f54-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/a6e1d70d80264f54-1600.webp",
+          "jpg": "media/events/images/47/a6e1d70d80264f54-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9696.JPG": {
+      "id": "00d6b45e3d41f193",
+      "source": "events/images/47/IMG_9696.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 360,
+          "webp": "media/events/images/47/00d6b45e3d41f193-480.webp",
+          "jpg": "media/events/images/47/00d6b45e3d41f193-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "webp": "media/events/images/47/00d6b45e3d41f193-960.webp",
+          "jpg": "media/events/images/47/00d6b45e3d41f193-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "webp": "media/events/images/47/00d6b45e3d41f193-1600.webp",
+          "jpg": "media/events/images/47/00d6b45e3d41f193-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9704.JPG": {
+      "id": "2b84f48ea5e91983",
+      "source": "events/images/47/IMG_9704.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/2b84f48ea5e91983-480.webp",
+          "jpg": "media/events/images/47/2b84f48ea5e91983-480.jpg"
+        },
+        {
+          "width": 720,
+          "height": 1280,
+          "webp": "media/events/images/47/2b84f48ea5e91983-960.webp",
+          "jpg": "media/events/images/47/2b84f48ea5e91983-960.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9706.JPG": {
+      "id": "afef134014ae7699",
+      "source": "events/images/47/IMG_9706.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/afef134014ae7699-480.webp",
+          "jpg": "media/events/images/47/afef134014ae7699-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/afef134014ae7699-960.webp",
+          "jpg": "media/events/images/47/afef134014ae7699-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/afef134014ae7699-1600.webp",
+          "jpg": "media/events/images/47/afef134014ae7699-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9707.JPG": {
+      "id": "1ea97a1b9df6d331",
+      "source": "events/images/47/IMG_9707.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/1ea97a1b9df6d331-480.webp",
+          "jpg": "media/events/images/47/1ea97a1b9df6d331-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/1ea97a1b9df6d331-960.webp",
+          "jpg": "media/events/images/47/1ea97a1b9df6d331-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/1ea97a1b9df6d331-1600.webp",
+          "jpg": "media/events/images/47/1ea97a1b9df6d331-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9724.JPG": {
+      "id": "0417582f4cd927bc",
+      "source": "events/images/47/IMG_9724.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/0417582f4cd927bc-480.webp",
+          "jpg": "media/events/images/47/0417582f4cd927bc-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/0417582f4cd927bc-960.webp",
+          "jpg": "media/events/images/47/0417582f4cd927bc-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/0417582f4cd927bc-1600.webp",
+          "jpg": "media/events/images/47/0417582f4cd927bc-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9725.JPG": {
+      "id": "8259eb159ef859f2",
+      "source": "events/images/47/IMG_9725.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/8259eb159ef859f2-480.webp",
+          "jpg": "media/events/images/47/8259eb159ef859f2-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/8259eb159ef859f2-960.webp",
+          "jpg": "media/events/images/47/8259eb159ef859f2-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/8259eb159ef859f2-1600.webp",
+          "jpg": "media/events/images/47/8259eb159ef859f2-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9726.JPG": {
+      "id": "7e9673f8a710a565",
+      "source": "events/images/47/IMG_9726.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 360,
+          "webp": "media/events/images/47/7e9673f8a710a565-480.webp",
+          "jpg": "media/events/images/47/7e9673f8a710a565-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "webp": "media/events/images/47/7e9673f8a710a565-960.webp",
+          "jpg": "media/events/images/47/7e9673f8a710a565-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "webp": "media/events/images/47/7e9673f8a710a565-1600.webp",
+          "jpg": "media/events/images/47/7e9673f8a710a565-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9727.JPG": {
+      "id": "22ce9b2d3aaa5524",
+      "source": "events/images/47/IMG_9727.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/22ce9b2d3aaa5524-480.webp",
+          "jpg": "media/events/images/47/22ce9b2d3aaa5524-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/22ce9b2d3aaa5524-960.webp",
+          "jpg": "media/events/images/47/22ce9b2d3aaa5524-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/22ce9b2d3aaa5524-1600.webp",
+          "jpg": "media/events/images/47/22ce9b2d3aaa5524-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9735.JPG": {
+      "id": "1ac446aba3215132",
+      "source": "events/images/47/IMG_9735.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/1ac446aba3215132-480.webp",
+          "jpg": "media/events/images/47/1ac446aba3215132-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/1ac446aba3215132-960.webp",
+          "jpg": "media/events/images/47/1ac446aba3215132-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/1ac446aba3215132-1600.webp",
+          "jpg": "media/events/images/47/1ac446aba3215132-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9741.JPG": {
+      "id": "4a96829840dd7f27",
+      "source": "events/images/47/IMG_9741.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/4a96829840dd7f27-480.webp",
+          "jpg": "media/events/images/47/4a96829840dd7f27-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/4a96829840dd7f27-960.webp",
+          "jpg": "media/events/images/47/4a96829840dd7f27-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/4a96829840dd7f27-1600.webp",
+          "jpg": "media/events/images/47/4a96829840dd7f27-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9742.JPG": {
+      "id": "0df903088a1c83fa",
+      "source": "events/images/47/IMG_9742.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/0df903088a1c83fa-480.webp",
+          "jpg": "media/events/images/47/0df903088a1c83fa-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/0df903088a1c83fa-960.webp",
+          "jpg": "media/events/images/47/0df903088a1c83fa-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/0df903088a1c83fa-1600.webp",
+          "jpg": "media/events/images/47/0df903088a1c83fa-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9744.JPG": {
+      "id": "6b7c0144028df976",
+      "source": "events/images/47/IMG_9744.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/6b7c0144028df976-480.webp",
+          "jpg": "media/events/images/47/6b7c0144028df976-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/6b7c0144028df976-960.webp",
+          "jpg": "media/events/images/47/6b7c0144028df976-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/6b7c0144028df976-1600.webp",
+          "jpg": "media/events/images/47/6b7c0144028df976-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9747.JPG": {
+      "id": "c9d74d16926551cd",
+      "source": "events/images/47/IMG_9747.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/c9d74d16926551cd-480.webp",
+          "jpg": "media/events/images/47/c9d74d16926551cd-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/c9d74d16926551cd-960.webp",
+          "jpg": "media/events/images/47/c9d74d16926551cd-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/c9d74d16926551cd-1600.webp",
+          "jpg": "media/events/images/47/c9d74d16926551cd-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9751.JPG": {
+      "id": "24a7bd53a35be407",
+      "source": "events/images/47/IMG_9751.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/24a7bd53a35be407-480.webp",
+          "jpg": "media/events/images/47/24a7bd53a35be407-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/24a7bd53a35be407-960.webp",
+          "jpg": "media/events/images/47/24a7bd53a35be407-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/24a7bd53a35be407-1600.webp",
+          "jpg": "media/events/images/47/24a7bd53a35be407-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9752.JPG": {
+      "id": "fcd990641da15f6d",
+      "source": "events/images/47/IMG_9752.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/fcd990641da15f6d-480.webp",
+          "jpg": "media/events/images/47/fcd990641da15f6d-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/fcd990641da15f6d-960.webp",
+          "jpg": "media/events/images/47/fcd990641da15f6d-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/fcd990641da15f6d-1600.webp",
+          "jpg": "media/events/images/47/fcd990641da15f6d-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9753.JPG": {
+      "id": "4feddc5faa161309",
+      "source": "events/images/47/IMG_9753.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/4feddc5faa161309-480.webp",
+          "jpg": "media/events/images/47/4feddc5faa161309-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/4feddc5faa161309-960.webp",
+          "jpg": "media/events/images/47/4feddc5faa161309-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/4feddc5faa161309-1600.webp",
+          "jpg": "media/events/images/47/4feddc5faa161309-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9754.JPG": {
+      "id": "14d8de8366dc1765",
+      "source": "events/images/47/IMG_9754.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/14d8de8366dc1765-480.webp",
+          "jpg": "media/events/images/47/14d8de8366dc1765-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/14d8de8366dc1765-960.webp",
+          "jpg": "media/events/images/47/14d8de8366dc1765-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/14d8de8366dc1765-1600.webp",
+          "jpg": "media/events/images/47/14d8de8366dc1765-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9755.JPG": {
+      "id": "12f7d015c1ac3e1d",
+      "source": "events/images/47/IMG_9755.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/12f7d015c1ac3e1d-480.webp",
+          "jpg": "media/events/images/47/12f7d015c1ac3e1d-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/12f7d015c1ac3e1d-960.webp",
+          "jpg": "media/events/images/47/12f7d015c1ac3e1d-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/12f7d015c1ac3e1d-1600.webp",
+          "jpg": "media/events/images/47/12f7d015c1ac3e1d-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9756.JPG": {
+      "id": "84ba98d7a871fa65",
+      "source": "events/images/47/IMG_9756.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/84ba98d7a871fa65-480.webp",
+          "jpg": "media/events/images/47/84ba98d7a871fa65-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/84ba98d7a871fa65-960.webp",
+          "jpg": "media/events/images/47/84ba98d7a871fa65-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/84ba98d7a871fa65-1600.webp",
+          "jpg": "media/events/images/47/84ba98d7a871fa65-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9757.JPG": {
+      "id": "490ff13e4b1d6466",
+      "source": "events/images/47/IMG_9757.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/490ff13e4b1d6466-480.webp",
+          "jpg": "media/events/images/47/490ff13e4b1d6466-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/490ff13e4b1d6466-960.webp",
+          "jpg": "media/events/images/47/490ff13e4b1d6466-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/490ff13e4b1d6466-1600.webp",
+          "jpg": "media/events/images/47/490ff13e4b1d6466-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9758.JPG": {
+      "id": "7f67c63548621220",
+      "source": "events/images/47/IMG_9758.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/7f67c63548621220-480.webp",
+          "jpg": "media/events/images/47/7f67c63548621220-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/7f67c63548621220-960.webp",
+          "jpg": "media/events/images/47/7f67c63548621220-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/7f67c63548621220-1600.webp",
+          "jpg": "media/events/images/47/7f67c63548621220-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9759.JPG": {
+      "id": "47799b51cb2c4895",
+      "source": "events/images/47/IMG_9759.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/47799b51cb2c4895-480.webp",
+          "jpg": "media/events/images/47/47799b51cb2c4895-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/47799b51cb2c4895-960.webp",
+          "jpg": "media/events/images/47/47799b51cb2c4895-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/47799b51cb2c4895-1600.webp",
+          "jpg": "media/events/images/47/47799b51cb2c4895-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9760.JPG": {
+      "id": "0923b1ff3113f84a",
+      "source": "events/images/47/IMG_9760.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/0923b1ff3113f84a-480.webp",
+          "jpg": "media/events/images/47/0923b1ff3113f84a-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/0923b1ff3113f84a-960.webp",
+          "jpg": "media/events/images/47/0923b1ff3113f84a-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/0923b1ff3113f84a-1600.webp",
+          "jpg": "media/events/images/47/0923b1ff3113f84a-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9762.JPG": {
+      "id": "6827e1246513a6b7",
+      "source": "events/images/47/IMG_9762.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/6827e1246513a6b7-480.webp",
+          "jpg": "media/events/images/47/6827e1246513a6b7-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/6827e1246513a6b7-960.webp",
+          "jpg": "media/events/images/47/6827e1246513a6b7-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/6827e1246513a6b7-1600.webp",
+          "jpg": "media/events/images/47/6827e1246513a6b7-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9763.JPG": {
+      "id": "8764f1a10c6b8e24",
+      "source": "events/images/47/IMG_9763.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/8764f1a10c6b8e24-480.webp",
+          "jpg": "media/events/images/47/8764f1a10c6b8e24-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/8764f1a10c6b8e24-960.webp",
+          "jpg": "media/events/images/47/8764f1a10c6b8e24-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/8764f1a10c6b8e24-1600.webp",
+          "jpg": "media/events/images/47/8764f1a10c6b8e24-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9764.JPG": {
+      "id": "8154bd49747717bb",
+      "source": "events/images/47/IMG_9764.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/8154bd49747717bb-480.webp",
+          "jpg": "media/events/images/47/8154bd49747717bb-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/8154bd49747717bb-960.webp",
+          "jpg": "media/events/images/47/8154bd49747717bb-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/8154bd49747717bb-1600.webp",
+          "jpg": "media/events/images/47/8154bd49747717bb-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9767.JPG": {
+      "id": "b0dccc080b1246d0",
+      "source": "events/images/47/IMG_9767.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/b0dccc080b1246d0-480.webp",
+          "jpg": "media/events/images/47/b0dccc080b1246d0-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/b0dccc080b1246d0-960.webp",
+          "jpg": "media/events/images/47/b0dccc080b1246d0-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/b0dccc080b1246d0-1600.webp",
+          "jpg": "media/events/images/47/b0dccc080b1246d0-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9768.JPG": {
+      "id": "90b59c538f1fc1c9",
+      "source": "events/images/47/IMG_9768.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/90b59c538f1fc1c9-480.webp",
+          "jpg": "media/events/images/47/90b59c538f1fc1c9-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/90b59c538f1fc1c9-960.webp",
+          "jpg": "media/events/images/47/90b59c538f1fc1c9-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/90b59c538f1fc1c9-1600.webp",
+          "jpg": "media/events/images/47/90b59c538f1fc1c9-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9769.JPG": {
+      "id": "51914e93bca1e463",
+      "source": "events/images/47/IMG_9769.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/51914e93bca1e463-480.webp",
+          "jpg": "media/events/images/47/51914e93bca1e463-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/51914e93bca1e463-960.webp",
+          "jpg": "media/events/images/47/51914e93bca1e463-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/51914e93bca1e463-1600.webp",
+          "jpg": "media/events/images/47/51914e93bca1e463-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9770.JPG": {
+      "id": "b3c1ad374d2b3881",
+      "source": "events/images/47/IMG_9770.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/b3c1ad374d2b3881-480.webp",
+          "jpg": "media/events/images/47/b3c1ad374d2b3881-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/b3c1ad374d2b3881-960.webp",
+          "jpg": "media/events/images/47/b3c1ad374d2b3881-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/b3c1ad374d2b3881-1600.webp",
+          "jpg": "media/events/images/47/b3c1ad374d2b3881-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9772.JPG": {
+      "id": "6462a2e2020f9beb",
+      "source": "events/images/47/IMG_9772.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/6462a2e2020f9beb-480.webp",
+          "jpg": "media/events/images/47/6462a2e2020f9beb-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/6462a2e2020f9beb-960.webp",
+          "jpg": "media/events/images/47/6462a2e2020f9beb-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/6462a2e2020f9beb-1600.webp",
+          "jpg": "media/events/images/47/6462a2e2020f9beb-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9773.JPG": {
+      "id": "4f29af075a45d6e9",
+      "source": "events/images/47/IMG_9773.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/4f29af075a45d6e9-480.webp",
+          "jpg": "media/events/images/47/4f29af075a45d6e9-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/4f29af075a45d6e9-960.webp",
+          "jpg": "media/events/images/47/4f29af075a45d6e9-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/4f29af075a45d6e9-1600.webp",
+          "jpg": "media/events/images/47/4f29af075a45d6e9-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9774.JPG": {
+      "id": "745011b924c45c72",
+      "source": "events/images/47/IMG_9774.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/47/745011b924c45c72-480.webp",
+          "jpg": "media/events/images/47/745011b924c45c72-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/47/745011b924c45c72-960.webp",
+          "jpg": "media/events/images/47/745011b924c45c72-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/47/745011b924c45c72-1600.webp",
+          "jpg": "media/events/images/47/745011b924c45c72-1600.jpg"
+        }
+      ]
+    },
+    "events/images/47/IMG_9776.JPG": {
+      "id": "6e62d1d1a5ed0a18",
+      "source": "events/images/47/IMG_9776.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 853,
+          "webp": "media/events/images/47/6e62d1d1a5ed0a18-480.webp",
+          "jpg": "media/events/images/47/6e62d1d1a5ed0a18-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1706,
+          "webp": "media/events/images/47/6e62d1d1a5ed0a18-960.webp",
+          "jpg": "media/events/images/47/6e62d1d1a5ed0a18-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2844,
+          "webp": "media/events/images/47/6e62d1d1a5ed0a18-1600.webp",
+          "jpg": "media/events/images/47/6e62d1d1a5ed0a18-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0272.JPG": {
+      "id": "3057e0410d28e6a7",
+      "source": "events/images/48/IMG_0272.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/48/3057e0410d28e6a7-480.webp",
+          "jpg": "media/events/images/48/3057e0410d28e6a7-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/48/3057e0410d28e6a7-960.webp",
+          "jpg": "media/events/images/48/3057e0410d28e6a7-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/48/3057e0410d28e6a7-1600.webp",
+          "jpg": "media/events/images/48/3057e0410d28e6a7-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0273.JPG": {
+      "id": "1ea41be32dbb6746",
+      "source": "events/images/48/IMG_0273.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/48/1ea41be32dbb6746-480.webp",
+          "jpg": "media/events/images/48/1ea41be32dbb6746-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/48/1ea41be32dbb6746-960.webp",
+          "jpg": "media/events/images/48/1ea41be32dbb6746-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/48/1ea41be32dbb6746-1600.webp",
+          "jpg": "media/events/images/48/1ea41be32dbb6746-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0274.JPG": {
+      "id": "3050cfe5dc34dfc3",
+      "source": "events/images/48/IMG_0274.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/48/3050cfe5dc34dfc3-480.webp",
+          "jpg": "media/events/images/48/3050cfe5dc34dfc3-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/48/3050cfe5dc34dfc3-960.webp",
+          "jpg": "media/events/images/48/3050cfe5dc34dfc3-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/48/3050cfe5dc34dfc3-1600.webp",
+          "jpg": "media/events/images/48/3050cfe5dc34dfc3-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0295.JPG": {
+      "id": "51e625be850c9631",
+      "source": "events/images/48/IMG_0295.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "media/events/images/48/51e625be850c9631-480.webp",
+          "jpg": "media/events/images/48/51e625be850c9631-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1280,
+          "webp": "media/events/images/48/51e625be850c9631-960.webp",
+          "jpg": "media/events/images/48/51e625be850c9631-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 2133,
+          "webp": "media/events/images/48/51e625be850c9631-1600.webp",
+          "jpg": "media/events/images/48/51e625be850c9631-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0300.JPG": {
+      "id": "8f0b560c5e8fe3f1",
+      "source": "events/images/48/IMG_0300.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 360,
+          "webp": "media/events/images/48/8f0b560c5e8fe3f1-480.webp",
+          "jpg": "media/events/images/48/8f0b560c5e8fe3f1-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "webp": "media/events/images/48/8f0b560c5e8fe3f1-960.webp",
+          "jpg": "media/events/images/48/8f0b560c5e8fe3f1-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "webp": "media/events/images/48/8f0b560c5e8fe3f1-1600.webp",
+          "jpg": "media/events/images/48/8f0b560c5e8fe3f1-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0301.JPG": {
+      "id": "5be8241ccce07010",
+      "source": "events/images/48/IMG_0301.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 360,
+          "webp": "media/events/images/48/5be8241ccce07010-480.webp",
+          "jpg": "media/events/images/48/5be8241ccce07010-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "webp": "media/events/images/48/5be8241ccce07010-960.webp",
+          "jpg": "media/events/images/48/5be8241ccce07010-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "webp": "media/events/images/48/5be8241ccce07010-1600.webp",
+          "jpg": "media/events/images/48/5be8241ccce07010-1600.jpg"
+        }
+      ]
+    },
+    "events/images/48/IMG_0303.JPG": {
+      "id": "405c4077dbfb33cb",
+      "source": "events/images/48/IMG_0303.JPG",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 360,
+          "webp": "media/events/images/48/405c4077dbfb33cb-480.webp",
+          "jpg": "media/events/images/48/405c4077dbfb33cb-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "webp": "media/events/images/48/405c4077dbfb33cb-960.webp",
+          "jpg": "media/events/images/48/405c4077dbfb33cb-960.jpg"
+        },
+        {
+          "width": 1600,
+          "height": 1200,
+          "webp": "media/events/images/48/405c4077dbfb33cb-1600.webp",
+          "jpg": "media/events/images/48/405c4077dbfb33cb-1600.jpg"
+        }
+      ]
+    },
     "events/images/sfd-1403/IMG_6752.JPG": {
       "id": "d6af00dbaea58aac",
       "source": "events/images/sfd-1403/IMG_6752.JPG",
@@ -11688,6 +14514,60 @@
           "height": 1254,
           "webp": "media/events/poster/46/6b951737c16cd4b1-1600.webp",
           "jpg": "media/events/poster/46/6b951737c16cd4b1-1600.jpg"
+        }
+      ]
+    },
+    "events/poster/47/poster-47.png": {
+      "id": "51c8f8f46ce01aa1",
+      "source": "events/poster/47/poster-47.png",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 480,
+          "webp": "media/events/poster/47/51c8f8f46ce01aa1-480.webp",
+          "jpg": "media/events/poster/47/51c8f8f46ce01aa1-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 960,
+          "webp": "media/events/poster/47/51c8f8f46ce01aa1-960.webp",
+          "jpg": "media/events/poster/47/51c8f8f46ce01aa1-960.jpg"
+        },
+        {
+          "width": 1254,
+          "height": 1254,
+          "webp": "media/events/poster/47/51c8f8f46ce01aa1-1600.webp",
+          "jpg": "media/events/poster/47/51c8f8f46ce01aa1-1600.jpg"
+        }
+      ]
+    },
+    "events/poster/48/poster-48.png": {
+      "id": "b51c7b4e8ff4ccfb",
+      "source": "events/poster/48/poster-48.png",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 506,
+          "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-480.webp",
+          "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 1013,
+          "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-960.webp",
+          "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-960.jpg"
+        },
+        {
+          "width": 1124,
+          "height": 1186,
+          "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-1600.webp",
+          "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-1600.jpg"
         }
       ]
     },
