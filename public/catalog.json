@@ -7368,6 +7368,38 @@
           ]
         }
       ]
+    },
+    "49": {
+      "images": [],
+      "posters": [
+        {
+          "id": "c3d2a9f0cd2595a1",
+          "source": "events/poster/49/poster-49.png",
+          "alt": "",
+          "credit": "",
+          "featured": false,
+          "variants": [
+            {
+              "width": 480,
+              "height": 480,
+              "webp": "media/events/poster/49/c3d2a9f0cd2595a1-480.webp",
+              "jpg": "media/events/poster/49/c3d2a9f0cd2595a1-480.jpg"
+            },
+            {
+              "width": 960,
+              "height": 960,
+              "webp": "media/events/poster/49/c3d2a9f0cd2595a1-960.webp",
+              "jpg": "media/events/poster/49/c3d2a9f0cd2595a1-960.jpg"
+            },
+            {
+              "width": 1254,
+              "height": 1254,
+              "webp": "media/events/poster/49/c3d2a9f0cd2595a1-1600.webp",
+              "jpg": "media/events/poster/49/c3d2a9f0cd2595a1-1600.jpg"
+            }
+          ]
+        }
+      ]
     }
   },
   "files": {
@@ -14568,6 +14600,33 @@
           "height": 1186,
           "webp": "media/events/poster/48/b51c7b4e8ff4ccfb-1600.webp",
           "jpg": "media/events/poster/48/b51c7b4e8ff4ccfb-1600.jpg"
+        }
+      ]
+    },
+    "events/poster/49/poster-49.png": {
+      "id": "c3d2a9f0cd2595a1",
+      "source": "events/poster/49/poster-49.png",
+      "alt": "",
+      "credit": "",
+      "featured": false,
+      "variants": [
+        {
+          "width": 480,
+          "height": 480,
+          "webp": "media/events/poster/49/c3d2a9f0cd2595a1-480.webp",
+          "jpg": "media/events/poster/49/c3d2a9f0cd2595a1-480.jpg"
+        },
+        {
+          "width": 960,
+          "height": 960,
+          "webp": "media/events/poster/49/c3d2a9f0cd2595a1-960.webp",
+          "jpg": "media/events/poster/49/c3d2a9f0cd2595a1-960.jpg"
+        },
+        {
+          "width": 1254,
+          "height": 1254,
+          "webp": "media/events/poster/49/c3d2a9f0cd2595a1-1600.webp",
+          "jpg": "media/events/poster/49/c3d2a9f0cd2595a1-1600.jpg"
         }
       ]
     },
